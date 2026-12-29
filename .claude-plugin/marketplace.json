@@ -1,0 +1,6 @@
+{
+  "name": "fix-ai-slop-text",
+  "description": "A skill that makes text for readers sound as if a person wrote it",
+  "owner": { "name": "Marcel Danz" },
+  "plugins": [{ "name": "fix-ai-slop-text", "source": "./fix-ai-slop-text" }]
+}

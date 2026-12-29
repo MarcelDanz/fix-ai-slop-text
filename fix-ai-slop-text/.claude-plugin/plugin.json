@@ -1,0 +1,1 @@
+{ "name": "fix-ai-slop-text", "description": "Finds the sentence shapes that make a text read as AI-written and rewrites them without changing the meaning" }
