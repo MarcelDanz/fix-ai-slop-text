@@ -1,4 +1,5 @@
-# anti-ai-slop-text
+# fix-anti-ai-slop-text
+
 An AI skill to rewrite and evaluate any text to sound like a human.
 
 The skill is in [`fix-ai-slop-text/SKILL.md`](fix-ai-slop-text/SKILL.md). It has six rules, a method and examples, and it works on any text for readers.
