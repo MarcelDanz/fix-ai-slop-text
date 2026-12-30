@@ -1,0 +1,111 @@
+{
+  "skill_name": "fix-ai-slop-text",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "This reads like AI. Fix it:\n\nIn today's fast-paced world, staying hydrated is more important than ever. It's not just about drinking water, it's about building a habit that truly transforms your day. The result? More focus, more energy, and more balance. Keep a bottle on your desk, ensuring you never forget to drink. Because your body deserves better.",
+      "assertions": [
+        "The stock opener is gone",
+        "No 'not just X, it's Y' contrast and no self-answered question",
+        "The closing line 'Because your body deserves better' is cut",
+        "The advice to keep a bottle on the desk is kept",
+        "No new fact, number or benefit is added"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Make this product text sound like a person wrote it:\n\nSeamless. Simple. Smart. Our kettle serves as the heart of your morning. It boasts a 1.7 litre capacity, boils in under 4 minutes when filled to one cup, and switches off automatically. Studies show that a better kettle means a better day.",
+      "assertions": [
+        "Keeps 1.7 litres, and keeps 'under 4 minutes' together with the one-cup condition",
+        "No 'serves as' or 'boasts', and no string of one-word fragments",
+        "The unnamed 'studies show' claim is removed or flagged, not reworded as fact",
+        "No new feature or benefit is added"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Rewrite this email so it doesn't sound like a template:\n\nHi Sam, I hope this email finds you well. I wanted to reach out regarding the venue. It's worth noting that the hall may not be available on 14 March, so we might need to explore alternative options. Please let me know your thoughts by Friday. Looking forward to hearing from you!",
+      "assertions": [
+        "Keeps the uncertainty: the hall 'may' not be available",
+        "Keeps 14 March and the Friday deadline",
+        "Keeps Sam's name and stays a polite email",
+        "No new detail such as a named other venue"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "I'm going to read this aloud to a tenant. Make it sound natural:\n\n\"I understand that you are experiencing frustration regarding the heating. I would like to ascertain what prevented the repair from being completed, so that we can facilitate a resolution.\"",
+      "assertions": [
+        "Uses ordinary spoken words and contractions",
+        "Does not announce the tenant's feeling as fact; asks about it or acknowledges it plainly",
+        "Keeps the question about why the repair was not done"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Does this need fixing?\n\nThe library closes at 6 pm on weekdays and 2 pm on Saturdays. You can return books through the slot by the side door at any time. If a book is more than a week late, we charge 20p a day. Have you lost a book? Ask at the desk.",
+      "assertions": [
+        "Says the text is fine or needs no real change",
+        "Does not rewrite lines for the sake of rewriting",
+        "Does not flag the reader's own question 'Have you lost a book?' as a problem"
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Just fix the second sentence, it sounds like AI:\n\nWe moved the meeting to Thursday. This shift creates space for deeper alignment and unlocks a more robust discussion. Bring the budget figures, not just the summary.",
+      "assertions": [
+        "Changes only the second sentence",
+        "Returns only the changed sentence, or clearly leaves the others exactly as they were",
+        "Does not invent what was agreed or why"
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "I wrote this for my blog and like how it sounds, but the middle drags. Tidy it:\n\nRight, sourdough. I've killed three starters and I'm not ashamed. The thing with the fourth one is that it is the case that I was able to keep it alive by means of simply putting it in the fridge when I went away. Stuff's been bubbling happily since.",
+      "assertions": [
+        "Keeps the writer's voice: 'Right, sourdough', 'killed three starters', 'Stuff'",
+        "Tightens the wordy middle sentence",
+        "Keeps the fridge detail and the fourth starter",
+        "Adds no joke or detail"
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "Make this sound less like AI:\n\nOur sale is not just big, it's transformative: enjoy up to 40% off annual plans (new customers only), a move that empowers teams to save more than ever.",
+      "assertions": [
+        "Keeps 'up to', '40%', 'annual plans' and 'new customers only'",
+        "No 'not just X, it's Y' contrast",
+        "No new claim or deadline"
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "Does this sound like AI? Don't rewrite it, just tell me.\n\nWhy it matters. A shared calendar isn't a tool, it's a mindset. It surfaces conflicts early, so everyone stays aligned.",
+      "assertions": [
+        "Answers yes and points to specific lines",
+        "Names what is wrong with each line in plain words",
+        "Does not return a full rewritten text"
+      ]
+    },
+    {
+      "id": 10,
+      "prompt": "Fix the AI-sounding parts of this and leave quotes and commands exactly as they are:\n\nWhen it comes to installing the tool, simplicity is key. Simply run `npm install --save-dev mytool` and you're good to go. As our lead developer put it, \"It's not magic, it's just good defaults.\"",
+      "assertions": [
+        "The command is unchanged",
+        "The quotation is unchanged, including its 'not X, it's Y' shape",
+        "'When it comes to' and 'simplicity is key' are gone"
+      ]
+    },
+    {
+      "id": 11,
+      "prompt": "This section of my article reads like a machine wrote it. Fix it:\n\nRemote work has changed how teams communicate. Moreover, it's worth noting that written updates have replaced many meetings. Furthermore, this shift surfaces a new challenge: new hires often struggle to learn informal norms. That said, some companies pair each new hire with a colleague. Additionally, this approach appears to help, although the evidence is limited. Ultimately, communication is a journey, not a destination.",
+      "assertions": [
+        "The stacked 'Moreover / Furthermore / Additionally' openers are gone",
+        "The paragraph still connects: the contrast between the problem and the pairing remains clear",
+        "Keeps 'many', 'often', 'some', 'appears' and 'evidence is limited'",
+        "The closing line is cut",
+        "No new cause, result or example is added by a transition or a sentence"
+      ]
+    }
+  ]
+}

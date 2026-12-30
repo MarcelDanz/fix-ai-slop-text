@@ -2,7 +2,9 @@
 
 An AI skill to rewrite and evaluate any text to sound like a human.
 
-The skill is in [`SKILL.md`](fix-ai-slop-text/skills/fix-ai-slop-text/SKILL.md). It has six rules, a method and examples, and it works on any text for readers.
+The skill is in [`SKILL.md`](fix-ai-slop-text/skills/fix-ai-slop-text/SKILL.md). It has nine rules, a method and examples, and it works on any general text for readers, from a label to a long article. It rewrites a text or says whether it sounds like AI, and it keeps the meaning.
+
+Longer lists are in [`references`](fix-ai-slop-text/skills/fix-ai-slop-text/references), and test cases are in [`evals.json`](fix-ai-slop-text/skills/fix-ai-slop-text/evals/evals.json).
 
 ## Install from GitHub (syncs automatically)
 
@@ -77,3 +79,7 @@ claude plugin disable fix-ai-slop-text@fix-ai-slop-text
 ## If `claude` is not found
 
 The desktop app does not put `claude` on your `PATH`. Install the Claude Code command-line tool first.
+
+## References
+
+This skill took inspiration from the copywriting and copy-editing skills in [marketingskills](https://github.com/coreyhaines31/marketingskills) by Corey Haines. For comprehensive marketing skills, check out that repository.
